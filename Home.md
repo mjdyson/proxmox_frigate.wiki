@@ -31,3 +31,14 @@ And storage use
 
 <img width="748" alt="image" src="https://github.com/mjdyson/proxmox_frigate/assets/4598068/9fda1895-c658-4f9a-ab46-d7336f370def">
 
+# Setting up the Coral
+
+The Coral was a pain. Lots of false starts and config changes. 
+What I do remember is that it the official Coral page has a step to test the device. Once this happens for the first time, it seems to just make the device work.
+
+https://coral.ai/docs/accelerator/get-started/#next-steps
+
+<img width="583" alt="image" src="https://github.com/mjdyson/proxmox_frigate/assets/4598068/02a1168a-a341-4e58-a98f-0ff240162885">
+
+
+
