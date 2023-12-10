@@ -1,5 +1,13 @@
 Welcome to the proxmox_frigate wiki!
 
+If anyone stumbles across this config and finds something that could be improved, please reach out.
+
+# Specs of my box
+
+i5-6500T
+8GB RAM 
+128GB SSD
+
 # In Proxmox
 
 In Proxmox I've created an lxc container running Debian 10 (Buster) with 2 CPUs and 1GB Memory
