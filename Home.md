@@ -1,5 +1,3 @@
-Welcome to the proxmox_frigate wiki!
-
 If anyone stumbles across this config and finds something that could be improved, please reach out.
 
 # Specs of my box
